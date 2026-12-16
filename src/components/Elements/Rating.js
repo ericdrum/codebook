@@ -1,5 +1,3 @@
-import { BsFillStarFill, BsStar } from "react-icons/bs";
-
 export const Rating = ({ rating }) => {
   let ratingArray = Array(5).fill(false);
   for (let i = 0; i < rating; i++) {
